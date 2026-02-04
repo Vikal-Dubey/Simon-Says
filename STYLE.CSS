@@ -1,0 +1,52 @@
+
+.box{
+    display: flex;
+    justify-content: center;
+}
+.pink{
+    background-color: blue;
+    border: 10px solid black;
+    border-radius: 20px;
+    height: 150px;
+    width: 150px;
+    margin: 50px;
+
+    
+}
+.cyan{
+    background-color: cyan;
+    border: 10px solid black;
+    border-radius: 20px;
+    height: 150px;
+    width: 150px;
+    margin: 50px;
+
+    
+}
+.orange{
+    background-color: red;
+    border: 10px solid black;
+    border-radius: 20px;
+    height: 150px;
+    width: 150px;
+    margin: 50px;
+
+    
+}
+.purple{
+    background-color: yellow;
+    border: 10px solid black;
+    border-radius: 20px;
+    height: 150px;
+    width: 150px;
+    margin: 50px;
+   
+    
+
+}
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color: black;
+}
